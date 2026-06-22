@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Nithyashree 👋
 
-<!--
-**Nithyashree715/Nithyashree715** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer | Python Developer | AI & ML Graduate
 
-Here are some ideas to get you started:
+B.Tech Artificial Intelligence and Machine Learning graduate with hands-on experience in Python, SQL, Machine Learning, and Data Structures & Algorithms. Passionate about building practical software solutions and continuously improving problem-solving skills through projects and coding practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+
+I enjoy solving problems using Python and continuously improving my programming skills through hands-on projects and coding practice. Actively building projects in Python and Artificial Intelligence while strengthening problem-solving and software development skills.
+
+## 🏆 Highlights
+
+- Solved 150+ coding problems on LeetCode
+- CGPA: 8.06/10
+- Built projects using Python and Machine Learning
+
+## 💻 Technical Skills
+
+**Programming:** Python, SQL
+
+**Core Concepts:** Data Structures & Algorithms, Object-Oriented Programming
+
+**Technologies:** Machine Learning, Natural Language Processing, Flask, Pandas, NumPy, Scikit-learn
+
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+## 📫 Contact
+
+Email: nsnithya07@gmail.com
+Location: Coimbatore, Tamil Nadu
